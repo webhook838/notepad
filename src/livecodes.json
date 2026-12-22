@@ -4,14 +4,14 @@
   "head": "<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />",
   "htmlAttrs": "lang=\"en\" class=\"\"",
   "tags": [],
-  "activeEditor": "script",
+  "activeEditor": "style",
   "markup": {
     "language": "html",
-    "content": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Document</title>\n</head>\n<body>\n  <button id=\"sv_btn\">Save_btn</button>\n  <button id=\"ld_btn\">Load_btn</button>\n  <fieldset>\n    <textarea rows=28 cols=98 id=\"txt\"></textarea>\n  </fieldset>\n</body>\n</html>"
+    "content": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Document</title>\n</head>\n<body>\n  <button id=\"sv_btn\">Save_btn</button>\n  <button id=\"ld_btn\">Load_btn</button>\n  <fieldset title=\"Notepad\">\n    <legend>Notepad Text</legend>\n    <textarea rows=28 cols=98 id=\"txt\"></textarea>\n  </fieldset>\n</body>\n</html>"
   },
   "style": {
     "language": "css",
-    "content": "#txt {\n  resize: none;\n}"
+    "content": "#txt {\n  resize: none;\n  width: 100%;\n  height: 80vh;\n  box-sizing: border-box;\n}\n"
   },
   "script": {
     "language": "javascript",
