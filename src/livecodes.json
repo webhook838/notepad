@@ -1,0 +1,32 @@
+{
+  "title": "Untitled Project",
+  "description": "",
+  "head": "<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />",
+  "htmlAttrs": "lang=\"en\" class=\"\"",
+  "tags": [],
+  "activeEditor": "script",
+  "markup": {
+    "language": "html",
+    "content": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Document</title>\n</head>\n<body>\n  <button id=\"sv_btn\">Save_btn</button>\n  <button id=\"ld_btn\">Load_btn</button>\n  <fieldset>\n    <textarea rows=28 cols=98 id=\"txt\"></textarea>\n  </fieldset>\n</body>\n</html>"
+  },
+  "style": {
+    "language": "css",
+    "content": "#txt {\n  resize: none;\n}"
+  },
+  "script": {
+    "language": "javascript",
+    "content": "// DECLARATIONS\nconst savebtn = document.getElementById(\"sv_btn\")\nconst file = document.createElement(\"a\") ;\nconst txt = document.getElementById(\"txt\") ;\nconst loadbtn = document.getElementById(\"ld_btn\");\nconst fileInput = document.createElement(\"input\");\nfileInput.type = \"file\";\nfileInput.accept = \".txt,text/plain\";\nlet fName ;\n// FUNCTIONS\nfunction save_file(name) {\n  fName = name?.trim()\n  file.href = \"data:text/plain;charset=utf-8,\" + \".:.\" + encodeURIComponent(\"\\n\" + txt.value);\n  if (fName) { if (!fName.endsWith(\".txt\")) {file.download = fName + \".txt\"} else {file.download = fName}  } else { return }\n  file.click()\n}\n// LISTENERS\nsavebtn.addEventListener(\"click\", () => {\n  save_file(prompt(\"Please enter a file name.\"))\n})\nloadbtn.addEventListener(\"click\", () => {\n  fileInput.click();\n});\nfileInput.addEventListener(\"change\", async () => {\n  const selectedFile = fileInput.files[0];\n  if (!selectedFile) return;\n  let tmp1 = await selectedFile.text()\n  if (!tmp1.startsWith(\".:.\")) {fileInput.value = \"\"; return;}\n\n  txt.value = tmp1.replace(\".:.\\n\", \"\");\n  fileInput.value = \"\";\n});\nwindow.addEventListener(\"beforeunload\", (event) => {\n  event.preventDefault();\n  event.returnValue = \"\"; // Required for legacy/Chromium browser compatibility\n});\n\n"
+  },
+  "stylesheets": [],
+  "scripts": [],
+  "cssPreset": "",
+  "processors": [],
+  "customSettings": {},
+  "imports": {},
+  "types": {},
+  "tests": {
+    "language": "typescript",
+    "content": ""
+  },
+  "version": "49"
+}
