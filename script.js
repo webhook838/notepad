@@ -31,7 +31,15 @@ fileInput.addEventListener("change", async () => {
   fileInput.value = "";
 });
 window.addEventListener("beforeunload", (event) => {
+  localStorage.setItem("cached_text", txt.value)
   event.preventDefault();
   event.returnValue = ""; // Required for legacy/Chromium browser compatibility
 });
-
+window.addEventListener("load", () => {
+  if (localStorage.getItem("cached_text")) {
+    txt.value = localStorage.getItem("cached_text")
+  }
+});
+txt.addEventListener("input", () => {
+  localStorage.setItem("cached_text", txt.value);
+});
