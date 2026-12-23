@@ -4,10 +4,10 @@
   "head": "<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />",
   "htmlAttrs": "lang=\"en\" class=\"\"",
   "tags": [],
-  "activeEditor": "script",
+  "activeEditor": "markup",
   "markup": {
     "language": "html",
-    "content": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Document</title>\n</head>\n<body>\n  <button id=\"sv_btn\">Save_btn</button>\n  <button id=\"ld_btn\">Load_btn</button>\n  <fieldset title=\"Notepad\">\n    <legend>Notepad Text</legend>\n    <textarea rows=28 cols=98 id=\"txt\"></textarea>\n  </fieldset>\n</body>\n</html>"
+    "content": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Document</title>\n</head>\n<body>\n  <button id=\"sv_btn\">Save_btn</button>\n  <button id=\"ld_btn\">Load_btn</button>\n  <fieldset title=\"Notepad\">\n    <legend>Notepad Text</legend>\n    <textarea rows=28 cols=98 id=\"txt\"></textarea>\n  </fieldset>\n  <footer>\n    <p>version 0.3</p>\n  </footer>\n</body>\n</html>"
   },
   "style": {
     "language": "css",
